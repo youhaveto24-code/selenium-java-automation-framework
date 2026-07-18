@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Framework Suite">
+
+    <listeners>
+        <listener class-name="com.raj.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+
+        <classes>
+
+            <class name="com.raj.automation.tests.LoginNavigationTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

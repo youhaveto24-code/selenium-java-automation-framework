@@ -1,6 +1,8 @@
 package com.raj.automation.tests;
 
 import com.raj.automation.base.BaseTest;
+import com.raj.automation.config.ConfigReader;
+import com.raj.automation.constants.FrameworkConstants;
 import com.raj.automation.driver.DriverFactory;
 import com.raj.automation.pages.HomePage;
 import com.raj.automation.pages.LoginPage;
@@ -12,17 +14,14 @@ public class LoginNavigationTest extends BaseTest {
     @Test
     public void verifyUserCanNavigateToLoginPage() {
 
-        DriverFactory.getDriver()
-                .get("https://automationexercise.com");
+        HomePage homePage = new HomePage().open();
 
-        HomePage homePage = new HomePage();
+        LoginPage loginPage = homePage.clickSignupLogin();
 
-        LoginPage loginPage =
-                homePage.clickSignupLogin();
-
-        Assert.assertTrue(
-                loginPage.isNewUserSignupDisplayed(),
-                "New User Signup section should be displayed."
-        );
+//        Assert.assertTrue(
+//                loginPage.isNewUserSignupDisplayed(),
+//                "New User Signup section should be displayed."
+//        );
+        Assert.fail("Intentional failure");
     }
 }
